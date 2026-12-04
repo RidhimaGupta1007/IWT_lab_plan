@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Product Store</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: lightgrey;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 220px;
+            height: 320px;
+            margin: 15px;
+            padding: 10px;
+            border: 2px solid black;
+            border-radius: 8px;
+        }
+
+        .card img {
+            width: 150px;
+            height: 120px;
+            object-fit: contain;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 8px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Product Store</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300" alt="Headphones">
+            <h2>Headphones</h2>
+            <p>Good quality sound.</p>
+            <h3>Price: ₹999</h3>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300" alt="Watch">
+            <h2>Smart Watch</h2>
+            <p>Useful for daily fitness.</p>
+            <h3>Price: ₹1499</h3>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=300" alt="Keyboard">
+            <h2>Keyboard</h2>
+            <p>Easy typing experience.</p>
+            <h3>Price: ₹799</h3>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

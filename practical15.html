@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Technology News</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            margin: 0;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+        }
+
+        .box {
+            background-color: white;
+            width: 30%;
+            padding: 15px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        h2 {
+            color: blue;
+        }
+
+        /* Tablet View */
+        @media (max-width: 768px) {
+            .container {
+                flex-wrap: wrap;
+            }
+
+            .box {
+                width: 45%;
+            }
+        }
+
+        /* Mobile View */
+        @media (max-width: 480px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .box {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Technology News</h1>
+        <p>Latest Technology Updates</p>
+    </header>
+
+    <div class="container">
+
+        <div class="box">
+            <h2>Artificial Intelligence</h2>
+            <p>AI is making work easier and faster.</p>
+        </div>
+
+        <div class="box">
+            <h2>Mobile Phones</h2>
+            <p>New smartphones are launching every day.</p>
+        </div>
+
+        <div class="box">
+            <h2>Internet</h2>
+            <p>Internet connects people around the world.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
