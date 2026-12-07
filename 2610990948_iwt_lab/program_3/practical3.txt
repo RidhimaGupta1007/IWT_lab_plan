@@ -1,0 +1,17 @@
+Aim: To create a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Software & Hardware Requirements:
+
+• Text Editor: Notepad, Notepad++, or Visual Studio Code (VS Code)
+• Web Browser: Google Chrome, Microsoft Edge, or Mozilla Firefox
+• Operating System: Windows 10/11, Linux, or macOS
+
+Theory:
+
+Semantic HTML5 elements clearly describe their meaning and role to both the browser and the developer, improving code readability, accessibility (screen readers), and Search Engine Optimization (SEO).
+`**: Defines introductory content or a set of navigational links at the top of a page or section.
+• <nav>: Contains the primary navigation links for the website.
+`**: Groups thematically related content together, usually with a heading.
+• <article>: Represents independent, self-contained content (such as an announcement, news post, or book review).
+• <aside>: Defines content tangentially related to the main content, typically displayed as a sidebar (e.g., timings, quick links, or notices).
+• <footer>: Defines the bottom section of a document or section, usually containing copyright details, contact info, and address.

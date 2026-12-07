@@ -1,0 +1,16 @@
+Aim: Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Software & Tools Required:
+
+• Code Editor: Visual Studio Code (VS Code)
+• Frontend Technologies: HTML5, CSS3, Bootstrap 5 (via CDN)
+• Web Browser: Google Chrome / Microsoft Edge (for Developer Tools & Lighthouse testing)
+• Deployment Platform: GitHub Pages / Netlify
+
+Theory:
+
+1. HTML5: Provides semantic structure to the webpage using modern tags like <header>, <nav>, <section>, <article>, and <footer>.
+2. CSS3: Adds custom styling, color themes, hover transitions, and layout refinements over standard frameworks.
+3. Bootstrap 5: A mobile-first CSS framework that uses a 12-column responsive grid system and pre-built components (navbars, cards, forms, modals) to ensure cross-device compatibility.
+4. Testing & Optimization: Involves checking responsiveness across multiple screen sizes, validating HTML/CSS syntax, compressing assets, and running browser audits (e.g., Chrome Lighthouse) for performance, accessibility, and SEO.
+5. Deployment: Hosting the static files on a cloud server or Git-based platform so the website is accessible publicly via a live URL.

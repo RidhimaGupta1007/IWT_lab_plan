@@ -1,0 +1,19 @@
+Aim: Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Software & Tools Required:
+
+• Code Editor: Visual Studio Code / Notepad++
+• Web Browser: Google Chrome / Mozilla Firefox (with Developer Tools)
+• Validators & Testing Tools:
+	• W3C Markup Validation Service (HTML Validator)
+	• W3C CSS Validation Service (CSS Validator)
+	• Chrome DevTools (Device Toolbar & Lighthouse for Accessibility)
+
+Theory:
+
+Website maintenance ensures a deployed site remains accurate, functional, secure, and user-friendly over time:
+1. Content Updates: Keeping text, dates, announcements, and images current.
+2. Broken Link Checking: Identifying dead internal or external URLs (404 Not Found) and updating them to valid paths.
+3. HTML & CSS Validation: Checking code against W3C standards to eliminate syntax errors, unclosed tags, or deprecated attributes that cause cross-browser issues.
+4. Accessibility Verification: Ensuring the site is usable by people with disabilities (e.g., proper lang attributes, descriptive alt text on images, sufficient color contrast, and visible :focus indicators for keyboard navigation).
+5. Responsive Testing: Verifying that layouts adapt smoothly across mobile, tablet, and desktop viewports without horizontal scrolling or overlapping text.

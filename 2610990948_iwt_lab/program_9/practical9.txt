@@ -1,0 +1,13 @@
+Aim: To create a college/student portal webpage with a well-organized navigation menu, structured content sections, buttons, forms, and feedback messages using HTML, CSS, and JavaScript.
+
+Software / Tools Required:
+
+• Text Editor: VS Code, Notepad++, or Sublime Text
+• Web Browser: Google Chrome, Mozilla Firefox, or Microsoft Edge
+
+Theory:
+
+1. HTML (HyperText Markup Language): Provides the core structure of the webpage using semantic tags like <header>, <nav>, <section>, <form>, and <footer>.
+2. CSS (Cascading Style Sheets): Handles layout, typography, colors, responsiveness, and hover effects to make the portal visually organized and user-friendly.
+3. JavaScript: Adds interactivity by handling button clicks, switching tabs/sections, validating form inputs, and displaying dynamic feedback messages to the user without reloading the page.
+

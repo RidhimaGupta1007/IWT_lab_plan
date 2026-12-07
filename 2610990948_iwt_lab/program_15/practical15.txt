@@ -1,0 +1,8 @@
+Aim: A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+ Theory:
+
+• Viewport Meta Tag: Instructs the browser on how to control the page's dimensions and scaling (width=device-width, initial-scale=1.0).
+• Relative Units (rem, %, fr): Scale dynamically relative to the root font size or parent container, ensuring consistent proportions across different screen resolutions.
+• Viewport Units (vw, vh): Represent a percentage of the browser's viewport width and height, ideal for full-height hero banners or fluid typography.
+• Breakpoints & Media Queries (@media): Apply custom CSS rules when the viewport reaches specific widths (e.g., 768px for tablets and 1024px for desktops) to rearrange layouts cleanly

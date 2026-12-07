@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel and Tourism Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #eaf7f7;
+            text-align: center;
+        }
+
+        header {
+            background-color: teal;
+            color: white;
+            padding: 25px;
+            animation: slideDown 2s;
+        }
+
+        nav {
+            background-color: lightblue;
+            padding: 15px;
+        }
+
+        nav a {
+            color: black;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: red;
+            transition: 0.5s;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 30px;
+        }
+
+        .card {
+            background-color: white;
+            width: 270px;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px gray;
+            transition: transform 0.5s;
+            animation: fadeIn 2s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+
+        .card img:hover {
+            transform: scale(1.1);
+        }
+
+        button {
+            background-color: teal;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+
+        button:hover {
+            background-color: orange;
+            color: black;
+            transform: scale(1.1);
+        }
+
+        footer {
+            background-color: teal;
+            color: white;
+            padding: 15px;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Explore The World</h1>
+        <p>Discover Beautiful Places and Enjoy Your Journey</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Destinations</a>
+        <a href="#">Packages</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <h2>Popular Travel Destinations</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+                 alt="Beautiful mountain landscape">
+            <h3>Manali</h3>
+            <p>Enjoy beautiful mountains and snowfall.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206"
+                 alt="Beautiful beach and sea">
+            <h3>Goa</h3>
+            <p>Enjoy beaches, sunsets and water activities.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86"
+                 alt="Beautiful tropical island">
+            <h3>Maldives</h3>
+            <p>Experience peaceful islands and blue water.</p>
+            <button>Explore</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Explore The World. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+

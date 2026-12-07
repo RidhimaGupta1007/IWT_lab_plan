@@ -1,0 +1,12 @@
+Software Requirements:
+• Text Editor: Notepad, Notepad++, or VS Code
+• Web Browser: Google Chrome, Mozilla Firefox, or Microsoft Edge
+Theory:
+An HTML5 Form (<form>) is used to collect user input and send it to a server for processing. Different input controls are used depending on the type of data required:
+• Text Field (<input type="text">): Collects single-line text such as a student's name or roll number.
+• Password Field (<input type="password">): Masks entered characters for sensitive data like passwords.
+• Radio Buttons (<input type="radio">): Allows the user to select only one option from a predefined group (e.g., Gender).
+• Checkboxes (<input type="checkbox">): Allows the user to select multiple options simultaneously (e.g., Hobbies or Skills).
+• Dropdown List (<select> & <option>): Provides a collapsible list of options to save screen space (e.g., Course/Department).
+• Text Area (<textarea>): Collects multi-line text input (e.g., Residential Address).
+• Buttons (<input type="submit"> / <input type="reset">): Submits the form data or clears all entered fields.

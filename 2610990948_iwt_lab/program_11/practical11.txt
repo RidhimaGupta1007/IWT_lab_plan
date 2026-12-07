@@ -1,0 +1,17 @@
+Aim: To create and style a webpage using inline, internal and external CSS, demonstrating selectors, colors, units, typography and basic text styling.
+
+Theory / Concepts Covered:
+
+1. Types of CSS:
+	• Inline CSS: Applied directly to an HTML element using the style attribute.
+	• Internal CSS: Defined within a <style> tag inside the <head> section of an HTML document.
+	• External CSS: Written in a separate .css file and linked via the <link> tag.
+2. CSS Selectors:
+	• Element Selector: Targets HTML tags directly (e.g., body, p, h1).
+	• Class Selector (.): Targets elements with a specific class attribute.
+	• ID Selector (#): Targets a unique element with a specific id attribute.
+3. Colors, Units & Typography:
+	• Colors: Specified using color names (navy), HEX codes (#f4f4f9), or RGB values (rgb(44, 62, 80)).
+	• Units: Absolute units like px (pixels) and relative units like em, rem, and % (percentage).
+	• Typography & Text Styling: Controlled via properties like font-family, font-size, font-weight, text-align, text-decoration, line-height, and letter-spacing.
+

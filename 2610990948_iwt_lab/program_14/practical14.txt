@@ -1,0 +1,17 @@
+Aim: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Apparatus / Software Required:
+
+• Text Editor: Visual Studio Code / Notepad / Sublime Text
+• Web Browser: Google Chrome / Microsoft Edge / Mozilla Firefox
+
+Theory:
+
+1. CSS Box Model: Every HTML element is treated as a rectangular box consisting of four layers: Content, Padding, Border, and Margin.
+2. width & height: Define the dimensions of the content area (or the entire box depending on box-sizing).
+3. padding: Creates space inside the element, between the content and the border.
+4. border: Surrounds the padding and content with a visible line of specified thickness, style, and color.
+5. margin: Creates space outside the border, separating the card from neighboring elements.
+6. background: Sets the background color or image behind the content and padding areas.
+7. box-sizing: border-box: Ensures that padding and border are included within the element's total width and height, preventing layout overflow and making card sizing predictable.
+8.

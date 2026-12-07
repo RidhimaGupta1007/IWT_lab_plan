@@ -1,0 +1,13 @@
+
+Aim: To develop a course information webpage using HTML5 elements such as ordered lists, unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Software / Tools Required:
+• Text Editor (Notepad, Notepad++, or VS Code)
+• Web Browser (Google Chrome, Microsoft Edge, or Mozilla Firefox)
+
+Theory / HTML5 Elements Used:
+and`:** Semantic HTML5 tags used to define the introductory banner and internal navigation links of a webpage.
+(Unordered List) &` (Ordered List):** Used to display bulleted and numbered lists of items.
+• Nested Lists: Placing one list inside an <li> element of another list to show sub-categories or detailed modules.
+• <table>, <tr>, <th>, <td>: Used to organize course schedules, fees, and duration in rows and columns.
+• <a> (Anchor Tag): Creates hyperlinks to external resources, contact pages, or specific sections within the same page (#id).

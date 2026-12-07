@@ -1,0 +1,14 @@
+
+Aim: Deploy a tested and optimized static website on Github pages. Create and configure the repository, upload the required website files.
+
+Software & Tools Required:
+
+• Code Editor: Visual Studio Code (VS Code) or Notepad++
+• Version Control & Hosting: GitHub Account (GitHub Pages)
+• Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge
+
+Theory:
+
+GitHub Pages is a static site hosting service that takes HTML, CSS, and JavaScript files directly from a repository on GitHub, optionally runs the files through a build process, and publishes a live website.
+• Static Website: Consists of fixed web pages where every user receives the exact same content without server-side database processing.
+• Optimization: Includes clean, semantic HTML5 structure, responsive viewport meta tags, and embedded/minified CSS to ensure fast loading speeds across desktop and mobile devices.

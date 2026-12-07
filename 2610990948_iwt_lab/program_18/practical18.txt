@@ -1,0 +1,12 @@
+Aim: Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+Apparatus / Software Required:
+• A computer system with Windows/macOS/Linux
+• Text Editor (Visual Studio Code, Notepad++, or Sublime Text)
+• Web Browser (Google Chrome, Microsoft Edge, or Mozilla Firefox)
+
+Theory:
+1. CSS Transitions (transition): Allows property changes in CSS values (such as background color, size, or shadow) to occur smoothly over a specified duration rather than instantly.
+2. CSS Transforms (transform): Modifies the coordinate space of the CSS visual formatting model, enabling elements to be rotated (rotate), scaled (scale), moved (translate), or skewed (skew).
+3. CSS Keyframe Animations (@keyframes & animation): Controls intermediate steps in a CSS animation sequence by defining styles at specific waypoints (from 0% to 100%), allowing continuous or multi-stage movement without user interaction.
+

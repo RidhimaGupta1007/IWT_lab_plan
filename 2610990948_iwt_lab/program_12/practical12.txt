@@ -1,0 +1,13 @@
+
+Aim: To create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors, along with CSS specificity and inheritance
+
+Theory / Concepts Covered:
+
+• Element Selector: Targets all HTML elements of a specific type (e.g., p, h1, body).
+• Class Selector (.): Targets all elements with a specific class attribute (e.g., .card). Reusable across multiple elements.
+• ID Selector (#): Targets a single, unique element with a specific id attribute (e.g., #student-name).
+• Attribute Selector ([]): Targets elements based on the presence or value of an HTML attribute (e.g., a[target="_blank"], input[type="email"]).
+• Combined Selectors: Combine multiple selectors for precision—such as Descendant (div p), Child (ul > li), and Grouping (h1, h2).
+• CSS Specificity: Determines which style rule applies when multiple rules target the same element. Order of priority (lowest to highest):
+Element (1) < Class / Attribute (10) < ID (100) < Inline Style (1000)
+• CSS Inheritance: Child elements automatically inherit certain properties (like font-family and color) from their parent elements unless overridden.

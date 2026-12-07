@@ -1,0 +1,15 @@
+Aim: Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo elements ::before and ::after to insert decorative or functional content without modifying HTML
+
+Software Requirements:
+
+• Text Editor: Visual Studio Code, Notepad++, or Sublime Text
+• Web Browser: Google Chrome, Mozilla Firefox, or Microsoft Edge
+
+Theory:
+
+• CSS Pseudo-classes (:): Used to define a special state of an element. For example, changing a button's color when a user hovers over it (:hover), styling an input field when clicked (:focus), or targeting specific child elements (:first-child, :nth-child()).
+• CSS Pseudo-elements (::): Used to style specified parts of an element or insert virtual content without adding extra HTML tags.
+	• ::before: Inserts content before the actual content of an element.
+	• ::after: Inserts content after the actual content of an element.
+	• Both require the content property in CSS to render.
+

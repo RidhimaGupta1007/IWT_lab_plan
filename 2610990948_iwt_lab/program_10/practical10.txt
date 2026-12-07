@@ -1,0 +1,10 @@
+Aim: To improve a college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features.
+
+Objective / Theory:
+
+Web accessibility ensures that websites and web tools are designed and developed so that people with disabilities can use them effectively. Implementing accessibility standards (like WCAG) involves:
+• Semantic HTML: Using tags like <header>, <nav>, <main>, <section>, <article>, and <footer> instead of generic <div> tags to give structure and meaning to content for screen readers.
+• Skip Links: Adding a "Skip to main content" link at the top of the page so keyboard users can bypass repetitive navigation menus.
+• Alternative Text (alt): Providing descriptive alt attributes for <img> tags so screen readers can describe visuals to visually impaired users.
+• Accessible Forms: Associating every <input> with a <label> using the for and id attributes, and using aria-required or aria-describedby for clear instructions.
+• Focus Indicators: Ensuring :focus styles are clearly visible in CSS so keyboard-only users know which element is currently selected.

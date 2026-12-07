@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tasty Treats Food Menu</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff7ed;
+        }
+
+        header {
+            background-color: #b83227;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #333;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #b83227;
+            margin: 30px 10px;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .food {
+            background-color: white;
+            width: 250px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 3px 8px #ccc;
+            transition: transform 0.3s;
+        }
+
+        .food:hover {
+            transform: translateY(-5px);
+        }
+
+        .food img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .food h3 {
+            color: #b83227;
+            margin: 12px;
+        }
+
+        .food p {
+            margin: 8px;
+            color: #555;
+        }
+
+        .price {
+            color: green !important;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .category {
+            display: inline-block;
+            background-color: #ffe2d5;
+            color: #b83227;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 12px;
+        }
+
+        button {
+            background-color: #b83227;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin-top: 8px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 25px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            .menu {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .food {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍽 TASTY TREATS</h1>
+    <p>Fresh Food | Great Taste | Best Quality</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Food Menu</a>
+    <a href="#special">Specials</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to Tasty Treats</h2>
+    <p style="text-align:center;">
+        Enjoy delicious food made with fresh ingredients.
+    </p>
+</section>
+
+<h2 id="menu">Our Food Menu</h2>
+
+<div class="menu">
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger">
+        <span class="category">Fast Food</span>
+        <h3>Cheese Burger</h3>
+        <p>Fresh burger with cheese and vegetables.</p>
+        <p class="price">₹120</p>
+        <button type="button">Order Now</button>
+    </div>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=500" alt="Pizza">
+        <span class="category">Italian</span>
+        <h3>Veg Pizza</h3>
+        <p>Pizza topped with cheese and vegetables.</p>
+        <p class="price">₹250</p>
+        <button type="button">Order Now</button>
+    </div>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500" alt="Noodles">
+        <span class="category">Chinese</span>
+        <h3>Hakka Noodles</h3>
+        <p>Spicy noodles with fresh vegetables.</p>
+        <p class="price">₹150</p>
+        <button type="button">Order Now</button>
+    </div>
+
+        <div class="food">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500" alt="Salad">
+        <span class="category">Healthy</span>
+        <h3>Fresh Salad</h3>
+        <p>Healthy salad with fresh vegetables.</p>
+        <p class="price">₹100</p>
+        <button type="button">Order Now</button>
+    </div>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500" alt="Ice Cream">
+        <span class="category">Dessert</span>
+        <h3>Ice Cream</h3>
+        <p>Cold and creamy vanilla ice cream.</p>
+        <p class="price">₹90</p>
+        <button type="button">Order Now</button>
+    </div>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500" alt="Samosa">
+        <span class="category">Indian</span>
+        <h3>Veg Samosa</h3>
+        <p>Crispy samosa with spicy potato filling.</p>
+        <p class="price">₹40</p>
+        <button type="button">Order Now</button>
+    </div>
+
+</div>
+
+<section id="special">
+    <h2>Our Speciality</h2>
+    <p style="text-align:center; padding:10px;">
+        Fresh ingredients, affordable prices and delicious taste!
+    </p>
+</section>
+
+<footer id="contact">
+    <h3>Tasty Treats Restaurant</h3>
+    <p>Contact: 9876543210</p>
+    <p>Thank You for Visiting!</p>
+</footer>
+
+</body>
+</html>

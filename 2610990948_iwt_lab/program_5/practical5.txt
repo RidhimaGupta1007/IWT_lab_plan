@@ -1,0 +1,16 @@
+Aim: To enhance the student registration form by implementing HTML5 form validation using attributes such as required, pattern, min, max, minlength, maxlength, and other appropriate validation attributes.
+
+Objective:
+
+• To understand client-side validation without using JavaScript.
+• To restrict invalid user input using built-in HTML5 attributes.
+• To improve user experience by providing instant browser feedback on form submission.
+
+Theory:
+
+HTML5 introduces native form validation attributes that allow browsers to automatically check user inputs before sending data to the server. Common validation attributes include:
+• required: Ensures an input field cannot be left blank.
+• pattern: Validates input against a specific Regular Expression (Regex) (e.g., phone numbers or roll numbers).
+• min & max: Defines the minimum and maximum numeric or date values allowed.
+• minlength & maxlength: Restricts the minimum and maximum number of characters allowed in a text field.
+• Input Types (email, url, number, date): Automatically verifies that the entered format matches the expected data type.
